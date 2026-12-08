@@ -99,7 +99,8 @@ Some records contain missing ZIP codes and geographic coordinates.
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone git@github.com:hibachaudhry/CIS-422-Project.git
+cd CIS-422-Project 
 cd "CIS 422 Project"
 ```
 
