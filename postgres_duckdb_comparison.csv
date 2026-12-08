@@ -1,0 +1,6 @@
+Query,PostgreSQL Avg (ms),DuckDB Avg (ms),PostgreSQL Median (ms),DuckDB Median (ms)
+Requests by Borough,8.23,0.584,7.455,0.538
+Requests by Agency,7.588,0.771,7.577,0.756
+Requests by Complaint Type,8.012,1.474,7.979,1.007
+Daily Request Trends,6.363,1.598,6.35,1.495
+Top ZIP Codes,7.33,7.282,7.302,6.628

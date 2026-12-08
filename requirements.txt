@@ -1,0 +1,5 @@
+duckdb
+matplotlib
+pandas
+psycopg2-binary
+requests

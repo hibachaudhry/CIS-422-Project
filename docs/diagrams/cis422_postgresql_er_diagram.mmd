@@ -1,0 +1,44 @@
+erDiagram
+    AGENCIES o|--o{ SERVICE_REQUESTS : "agency (nullable FK)"
+    BOROUGHS o|--o{ SERVICE_REQUESTS : "borough_id (nullable FK)"
+    COMPLAINT_TYPES o|--o{ SERVICE_REQUESTS : "complaint_type_id (nullable FK)"
+
+    AGENCIES {
+        varchar agency PK
+        text agency_name
+    }
+    BOROUGHS {
+        integer borough_id PK
+        text borough_name
+    }
+    COMPLAINT_TYPES {
+        integer complaint_type_id PK
+        text complaint_type
+    }
+    SERVICE_REQUESTS {
+        bigint unique_key PK
+        varchar agency FK
+        integer borough_id FK
+        integer complaint_type_id FK
+        timestamp created_date
+        timestamp closed_date
+        text descriptor
+        varchar status
+        text incident_zip
+        double latitude
+        double longitude
+    }
+    COMPLAINTS {
+        bigint unique_key PK
+        timestamp created_date
+        timestamp closed_date
+        varchar agency
+        text agency_name
+        text complaint_type
+        text descriptor
+        varchar status
+        varchar borough
+        text incident_zip
+        double latitude
+        double longitude
+    }
